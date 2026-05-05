@@ -1,5 +1,5 @@
 {
-  "name": "node-ci-demo",
+  "name": "ci-demo",
   "version": "1.0.0",
   "description": "Basic Node.js CI example using GitHub Actions",
   "main": "index.js",
@@ -8,5 +8,14 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alokmisra/node-ci-demo.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alokmisra/node-ci-demo/issues"
+  },
+  "homepage": "https://github.com/alokmisra/node-ci-demo#readme"
 }
